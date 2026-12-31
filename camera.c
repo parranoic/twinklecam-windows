@@ -285,7 +285,15 @@ DWORD twinkle_next(unsigned char *out) {
 int main(int argc,char **argv){
     int test=argc>1 && strcmp(argv[1],"--test")==0;
     DWORD status=twinkle_open();
-    if(status){fprintf(stderr,"Camera open error %lu\n",status);return 1;}
+    if(status){
+        fprintf(stderr,"Camera open error %lu\n",status);
+        if(!test){
+            char message[240];
+            sprintf_s(message,sizeof(message),"Could not open the TwinkleCam (Windows error %lu). Check the USB connection, finish WinUSB setup, and close other apps using the camera.",status);
+            MessageBoxA(NULL,message,"TwinkleCam Pro",MB_OK|MB_ICONERROR);
+        }
+        return 1;
+    }
     if(!test){
         WNDCLASSA wc={0};
         wc.lpfnWndProc=window_proc;wc.hInstance=GetModuleHandleA(NULL);wc.lpszClassName="TwinklePreview";wc.hCursor=LoadCursor(NULL,IDC_ARROW);
