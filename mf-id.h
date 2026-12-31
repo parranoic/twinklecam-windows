@@ -1,0 +1,3 @@
+#pragma once
+#define TWINKLE_MF_ID L"{324FF4E3-9535-4A2C-8989-8BFEA48C7101}"
+#define TWINKLE_NAME L"TwinkleCam Pro"

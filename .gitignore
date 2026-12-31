@@ -1,0 +1,13 @@
+.build/
+*.exe
+*.dll
+*.obj
+*.lib
+*.exp
+*.pdb
+*.log
+*.bin
+*.cab
+*.hdr
+*.ex_
+Setup.*
