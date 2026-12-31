@@ -10,4 +10,5 @@
 *.cab
 *.hdr
 *.ex_
-Setup.*
+Setup.ini
+Setup.inx
