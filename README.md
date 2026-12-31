@@ -33,3 +33,7 @@ TwinkleCam is distributed under [GNU GPL version 2](LICENSE). The adapted source
 - **OV518 decoding** comes from Mark W. McClelland's decoder, with an integer IDCT by Yuri van Oers and original decompression code by OmniVision Technologies. The decoder is GPL-2.0-only. [v4l-utils 1.28.1 decoder](https://github.com/gjasny/v4l-utils/blob/v4l-utils-1.28.1/lib/libv4lconvert/ov518-decomp.c)
 - **DirectShow build dependency** uses Microsoft's MIT-licensed DirectShow base classes, fetched separately. [Windows Classic Samples](https://github.com/microsoft/Windows-classic-samples/tree/434f6002bdf9cf9829406c3ff2b33387982d6168/Samples/Win7Samples/multimedia/directshow/baseclasses)
 - **Media Foundation source** adapts the LensLink contributors' GPL-2.0-only implementation and follows Microsoft's MIT-licensed Windows-Camera sample. [LensLink source](https://github.com/parranoic/LensLink/blob/0ca22e15b836a0e40b0a3ab5c68c3196297895f1/virtual-camera/mf-source.cpp) · [Microsoft sample](https://github.com/microsoft/Windows-Camera/tree/626f8b19c5f367602f2e89c6b314573d3776c9df/Samples/VirtualCamera) · [Microsoft license](LICENSE-Microsoft.txt)
+
+## AI disclosure
+
+This project was developed with AI assistance using OpenAI Codex. The standalone preview was tested on physical hardware, and the project owner confirmed camera and microphone operation in Discord.
