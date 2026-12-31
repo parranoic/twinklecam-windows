@@ -12,7 +12,7 @@ A native Windows 11 x64 live preview for the Chicony DC-2120 TwinkleCam Pro with
 
 ## Camera integration
 
-The optional DirectShow source was tested with FFmpeg using physical live frames. Discord discovery remains unverified. Close the standalone preview before opening another capture client.
+The DirectShow source was tested with FFmpeg using live frames from the physical webcam. The project owner also confirmed that both TwinkleCam Pro video and the built-in USB microphone work in the Discord desktop app on Windows 11 x64. Close the standalone preview before opening Discord, then select **TwinkleCam Pro** under **Settings → Voice & Video → Camera**. Select the webcam microphone separately under **Input Device**.
 
 To build DirectShow support, fetch the [Windows Classic Samples](https://github.com/microsoft/Windows-classic-samples/tree/434f6002bdf9cf9829406c3ff2b33387982d6168/Samples/Win7Samples/multimedia/directshow/baseclasses) at commit `434f6002bdf9cf9829406c3ff2b33387982d6168` into `.build/windows-samples`, run `build-native.cmd`, then build and run the registration metadata tool:
 
